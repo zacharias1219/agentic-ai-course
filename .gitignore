@@ -1,0 +1,54 @@
+# Environment
+.env
+*.env
+!.env.example
+!sample.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Vector DBs
+chroma/
+.chroma/
+chroma_db/
+faiss_index/
+pgvector_data/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated
+*.pkl
+*.parquet
+*.feather
+run_logs/
+traces/
+outputs/

@@ -1,0 +1,33 @@
+[tool.pytest.ini_options]
+testpaths = [
+    "02_agent_loop/tests",
+    "03_tools_structured_outputs_mcp/tests",
+    "04_memory_rag_context/tests",
+    "05_eval_basics/tests",
+    "06_design_patterns/tests",
+    "07_multi_agent/tests",
+    "08_advanced_eval_observability/tests",
+    "09_production_security_enterprise/tests",
+    "10_failure_modes/tests",
+]
+asyncio_mode = "auto"
+markers = [
+    "slow: marks tests as slow (deselect with '-m not slow')",
+    "integration: marks tests requiring live API keys",
+    "unit: marks fast, offline unit tests",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E", "F", "W", "I", "N", "UP"]
+ignore = ["E501"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
